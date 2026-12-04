@@ -1,0 +1,10 @@
+../Core/Src/airbag.c:75:26:mpuWrite	32	static
+../Core/Src/airbag.c:80:12:mpuInit	32	static
+../Core/Src/airbag.c:98:13:SensorTask	56	static
+../Core/Src/airbag.c:130:13:CrashTask	40	static
+../Core/Src/airbag.c:176:13:logLine	24	static
+../Core/Src/airbag.c:183:13:LogTask	128	static
+../Core/Src/airbag.c:212:6:Airbag_Init	32	static,ignoring_inline_asm
+../Core/Src/airbag.c:233:6:HAL_GPIO_EXTI_Callback	24	static,ignoring_inline_asm
+../Core/Src/airbag.c:245:6:HAL_UART_RxCpltCallback	16	static
+../Core/Src/airbag.c:253:6:HAL_UART_ErrorCallback	16	static
