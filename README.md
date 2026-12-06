@@ -146,3 +146,5 @@ A recorded 10-cycle hardware run in [`STM32_AIRBAG/stress_results.csv`](STM32_AI
 ## Disclaimer
 
 This repository is an educational embedded systems prototype and is **not** an automotive safety system (not ISO 26262 / ASIL compliant). Do not connect it to a real vehicle or pyrotechnic inflator.
+
+## **The Chase CONTINUES**
